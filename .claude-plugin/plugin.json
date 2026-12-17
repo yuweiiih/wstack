@@ -1,0 +1,17 @@
+{
+  "name": "wstack",
+  "description": "Skills for PMs and people at startups who work with coding agents. Trust but verify.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Yu-Wei Hung",
+    "url": "https://ywhung.com"
+  },
+  "repository": "https://github.com/yuweiiih/wstack",
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "startups",
+    "review",
+    "decisions"
+  ]
+}

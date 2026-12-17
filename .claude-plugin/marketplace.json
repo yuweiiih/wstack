@@ -1,0 +1,15 @@
+{
+  "name": "yuweiiih",
+  "description": "Yu-Wei Hung's skills for PMs and people at startups.",
+  "owner": {
+    "name": "Yu-Wei Hung",
+    "url": "https://ywhung.com"
+  },
+  "plugins": [
+    {
+      "name": "wstack",
+      "source": "./",
+      "description": "Skills for PMs and people at startups who work with coding agents. Trust but verify."
+    }
+  ]
+}
