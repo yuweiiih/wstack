@@ -35,7 +35,7 @@ Two things to know. The first time team-map is needed, it asks you about your te
 
 ## Skills
 
-All six work as soon as they're installed. You don't need to remember them or ask for them. Each one below says when it kicks in. The quoted line under each name is the moment the skill is for.
+All seven work as soon as they're installed. You don't need to remember them or ask for them. Each one below says when it kicks in. The quoted line under each name is the moment the skill is for.
 
 ### on-purpose
 
@@ -108,6 +108,18 @@ With this skill the agent does it with you, in plain words. It sorts your reason
 *Kicks in on its own when you ask it to check your thinking, or when a decision of yours rests on what another company did, a trend or a benchmark.*
 
 [Read the skill](skills/first-principles/SKILL.md)
+
+### break-it-down
+
+> Okay, but now I'm more confused.
+
+You ask your agent what RAG does and it tells you. But the answer has two words you don't know, so you ask about those, and that answer has three more. You end up further from your question than when you started, when it could have explained it clearly the first time.
+
+With this skill the agent finds the part that lost you, and asks if it can't tell. It breaks that part down until a five-year-old would follow, gives one example of it in use the way a good non-fiction book would, and then brings it back to what you were working on. It doesn't use a new term without explaining it, and it doesn't go off on a tangent.
+
+*Kicks in on its own when you ask what something is or how it works, or say you didn't follow an answer.*
+
+[Read the skill](skills/break-it-down/SKILL.md)
 
 ## License
 
