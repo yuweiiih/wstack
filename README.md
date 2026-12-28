@@ -35,7 +35,7 @@ Two things to know. The first time team-map is needed, it asks you about your te
 
 ## Skills
 
-All seven work as soon as they're installed. You don't need to remember them or ask for them. Each one below says when it kicks in, and "How it behaves" lists what the agent does, step by step. The quoted line under each name is the moment the skill is for.
+All seven work as soon as they're installed. You don't need to remember them or ask for them. Each one below says when it kicks in, and "How it works" lists what the agent does, step by step. The quoted line under each name is the moment the skill is for.
 
 ### on-purpose
 
@@ -45,7 +45,7 @@ Ask your agent to fix something that looks wrong and it will, even when a teamma
 
 With this skill the agent stops before it changes anything it can't find a reason for. It shows you what it found and where it looked, so you can answer in one line, and it gets on with the rest of the work while it waits. It does the same before it tells a customer that something is a fault.
 
-**How it behaves**
+**How it works**
 
 1. Before it changes something, removes it or calls it a bug, it looks for why the thing is there. It checks the code around it, the commit and pull request that added it, your tickets, team chat and meeting notes.
 2. If it finds that someone decided it on purpose, it leaves the thing alone and tells you where that is written. If your task still needs the change, it says whose decision the change reverses. If the record says it was a mistake, it goes ahead.
@@ -67,7 +67,7 @@ A chat that is doing five jobs does all of them worse. You know that, and you st
 
 With this skill the agent notices when you've started a second job and writes the handoff for you. You get a prompt to paste into a new chat, with the goal, the files to read and what done looks like. It leaves you alone when you're only correcting it or moving to the next step.
 
-**How it behaves**
+**How it works**
 
 1. When a message asks for a different job, it says so in a sentence or two before it starts. A different job means a different kind of deliverable, or a part of the product that shares no files and no decisions with the job in hand.
 2. It writes a prompt you can paste into a new chat, in one block you can copy whole. The prompt has the goal, what is done, what is left, the files it needs, the decisions to keep and what done looks like.
@@ -88,7 +88,7 @@ It says nothing when you correct it, ask about the job in hand, ask for the next
 
 With this skill it does. Before it calls a change tested, it replays what real users reported against that change. You get a short list of who it helps, who it breaks and who to warn before it ships.
 
-**How it behaves**
+**How it works**
 
 1. It runs the project's own tests first, as it would anyway.
 2. It names the part of the product in the words a user would use, such as "basket" or "discount code", and searches your tickets, interview notes, replays and bug reports for those words.
@@ -110,7 +110,7 @@ You know which teammate catches every money mistake and which one does their bes
 
 With this skill the agent asks you once who is good for what and keeps your answers in a file on your machine, outside every repo. The agent reads that file, so what you write there goes to your model provider like the rest of your chat. From then on it picks the right person and words the ask the way that person responds to. In anything other people can read, it writes who to ask for what and leaves out what you think of them. It is not perfect at that, so read a shared doc before you commit it.
 
-**How it behaves**
+**How it works**
 
 1. The first time it has to pick someone, it asks who you work with. Then it asks five things about each person: their role, what to ask them for, what they catch, what they miss, and how to ask so that they act on it. It writes down your words and adds no judgement of its own.
 2. It saves your answers to `~/.wstack/team.md`, outside every repo, and tells you where the file is.
@@ -132,7 +132,7 @@ You have a point, and you know it. But the other person is louder, more senior o
 
 With this skill the agent reads the thread first and tells you in private whether the other person has a point. Then it writes your reply the way you write, in your words and about as short as you'd keep it, using only facts from the thread or from you. You read it, change what you want and send it yourself. If you haven't shown it the thread, it asks for it before it writes anything.
 
-**How it behaves**
+**How it works**
 
 1. Before it writes, it asks for three things: the thread itself, what you think in your own words, and what you want to happen. A summary of the thread is not enough.
 2. It reads the thread as an outsider and tells you in private what each person is asking for, where you disagree, and what the other person has right. If they are right on the main point, it says so and offers a reply that agrees well.
@@ -152,7 +152,7 @@ You write "our free users never convert" in a plan and your agent builds on it. 
 
 With this skill the agent does it with you, in plain words. It sorts your reasons into what you saw yourself, what you copied from somewhere else and what you guessed. When it can't tell where a fact came from, it asks you. Then it rebuilds the plan from only what you've seen and names one cheap way to check the biggest guess. If your reasoning holds, it says so and stops.
 
-**How it behaves**
+**How it works**
 
 1. It says in one sentence what it is about to do, then states your decision in one sentence.
 2. It sorts each of your reasons under one of three labels. Seen means you watched it happen in your own product or numbers. Copied means it was true for another company, a trend or an average. Guessed means nothing is behind it yet.
@@ -174,7 +174,7 @@ You ask your agent what RAG does and it tells you. But the answer has two words 
 
 With this skill the agent finds the part that lost you, and asks if it can't tell. It breaks that part down until a five-year-old would follow, gives one example of it in use the way a good non-fiction book would, and then brings it back to what you were working on. It doesn't use a new term without explaining it, and it doesn't go off on a tangent.
 
-**How it behaves**
+**How it works**
 
 1. It finds the part that lost you. If you pointed at a word, that is the part. If you only said "I don't get it", it picks the likeliest term and tells you which, or asks you to choose between two or three.
 2. It gives the short answer about your situation, in one or two sentences.
