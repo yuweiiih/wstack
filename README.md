@@ -59,6 +59,28 @@ It skips all of this for things that are plainly broken, such as a crash, lost d
 
 [Read the skill](skills/on-purpose/SKILL.md)
 
+### first-principles
+
+> Solutions to what?
+
+You write "our free users never convert" in a plan and your agent builds on it. It doesn't ask whether you pulled that number yourself or heard it in a meeting. Plans rest on lines like that, and on what worked for another company. Thinking from first principles means starting from what you have seen yourself, but people starting out don't think of it right away.
+
+With this skill the agent does it with you, in plain words. It sorts your reasons into what you saw yourself, what you copied from somewhere else and what you guessed. When it can't tell where a fact came from, it asks you. Then it rebuilds the plan from only what you've seen and names one cheap way to check the biggest guess. If your reasoning holds, it says so and stops.
+
+**How it works**
+
+1. It says in one sentence what it is about to do, then states your decision in one sentence.
+2. It sorts each of your reasons under one of three labels. Seen means you watched it happen in your own product or numbers. Copied means it was true for another company, a trend or an average. Guessed means nothing is behind it yet.
+3. When it can't tell where a fact came from, it asks you one question, about the fact your plan leans on most.
+4. For each copied reason, it says what had to be true over there and whether that is true for you.
+5. It rebuilds the plan from the seen reasons only, and names the cheapest check you could run this week on the biggest guess.
+
+It gives the verdict first. If your reasoning holds, it says so and stops. If you asked for something else, such as a spec or an email, it still does that in full and puts the check above it.
+
+*Kicks in on its own when you ask it to check your thinking, or when a decision of yours rests on what another company did, a trend or a benchmark.*
+
+[Read the skill](skills/first-principles/SKILL.md)
+
 ### one-thing
 
 > Open up a separate chat to do this.
@@ -143,28 +165,6 @@ With this skill the agent reads the thread first and tells you in private whethe
 *Kicks in on its own when you share a thread, an email or a comment and ask for help replying or pushing back.*
 
 [Read the skill](skills/make-my-case/SKILL.md)
-
-### first-principles
-
-> Solutions to what?
-
-You write "our free users never convert" in a plan and your agent builds on it. It doesn't ask whether you pulled that number yourself or heard it in a meeting. Plans rest on lines like that, and on what worked for another company. Thinking from first principles means starting from what you have seen yourself, but people starting out don't think of it right away.
-
-With this skill the agent does it with you, in plain words. It sorts your reasons into what you saw yourself, what you copied from somewhere else and what you guessed. When it can't tell where a fact came from, it asks you. Then it rebuilds the plan from only what you've seen and names one cheap way to check the biggest guess. If your reasoning holds, it says so and stops.
-
-**How it works**
-
-1. It says in one sentence what it is about to do, then states your decision in one sentence.
-2. It sorts each of your reasons under one of three labels. Seen means you watched it happen in your own product or numbers. Copied means it was true for another company, a trend or an average. Guessed means nothing is behind it yet.
-3. When it can't tell where a fact came from, it asks you one question, about the fact your plan leans on most.
-4. For each copied reason, it says what had to be true over there and whether that is true for you.
-5. It rebuilds the plan from the seen reasons only, and names the cheapest check you could run this week on the biggest guess.
-
-It gives the verdict first. If your reasoning holds, it says so and stops. If you asked for something else, such as a spec or an email, it still does that in full and puts the check above it.
-
-*Kicks in on its own when you ask it to check your thinking, or when a decision of yours rests on what another company did, a trend or a benchmark.*
-
-[Read the skill](skills/first-principles/SKILL.md)
 
 ### break-it-down
 
