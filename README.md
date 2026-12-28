@@ -63,7 +63,9 @@ It skips all of this for things that are plainly broken, such as a crash, lost d
 
 > Solutions to what?
 
-You write "our free users never convert" in a plan and your agent builds on it. It doesn't ask whether you pulled that number yourself or heard it in a meeting. Plans rest on lines like that, and on what worked for another company. Thinking from first principles means starting from what you have seen yourself, but people starting out don't think of it right away.
+First principles means building a plan up from what you know for sure, and not from what worked for someone else. It comes down to three questions: what did I see myself, what am I copying, and what am I guessing?
+
+You write "our free users never convert" in a plan and your agent builds on it. It doesn't ask whether you pulled that number yourself or heard it in a meeting. Plans rest on lines like that, and on what worked for another company. Most people starting out don't think to go back to first principles.
 
 With this skill the agent does it with you, in plain words. It sorts your reasons into what you saw yourself, what you copied from somewhere else and what you guessed. When it can't tell where a fact came from, it asks you. Then it rebuilds the plan from only what you've seen and names one cheap way to check the biggest guess. If your reasoning holds, it says so and stops.
 
